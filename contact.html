@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit the Showroom &mdash; Book a Test Drive | Apex Motors</title>
+  <meta name="description" content="Book a test drive or viewing at the Apex Motors showroom, 14 Admiralty Way, Lekki Phase 1, Lagos. Open Monday to Saturday, Sundays by appointment.">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="canonical" href="https://apexmotors.ng/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Visit the Showroom &mdash; Book a Test Drive | Apex Motors">
+  <meta property="og:description" content="Book a test drive or viewing at the Apex Motors showroom, 14 Admiralty Way, Lekki Phase 1, Lagos. Open Monday to Saturday, Sundays by appointment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="siteNav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Apex Motors home">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2 22 20H2L12 2Z" stroke="#F0A030" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M12 9.5 16.6 18H7.4L12 9.5Z" fill="#F0A030"/>
+        </svg>
+        <span>Apex Motors</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="index.html#process">How It Works</a>
+        <a href="contact.html">Visit Us</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__saved" href="garage.html" data-count="0" aria-label="Saved cars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 15 3.5 9.2A4.7 4.7 0 0 1 12 6.4a4.7 4.7 0 0 1 8.5 2.8C20.5 15 12 20.5 12 20.5Z"/></svg><span class="nav__saved-count" data-saved-count>0</span></a>
+        <a class="nav__phone" href="tel:+2348012345678">+234 801 234 5678</a>
+        <a class="btn btn--primary btn--sm" href="contact.html">Book a Test Drive</a>
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="inventory.html">Inventory</a>
+    <a href="index.html#process">How It Works</a>
+    <a href="contact.html">Visit Us</a>
+        <a href="garage.html">Saved Cars <span class="mm-count" data-saved-count>0</span></a>
+    <a class="btn btn--primary btn--block" href="contact.html">Book a Test Drive</a>
+  </div>
+
+  <!-- ===== PAGE HEAD ===== -->
+  <section class="page-head">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Visit Us</span></nav>
+      <div>
+        <span class="eyebrow"><i class="dot" aria-hidden="true"></i> Open today until 18:00</span>
+        <h1 class="h1" style="margin-top:18px">Book a test drive.</h1>
+        <p class="lead">Tell us which car and when. We confirm by phone within two business hours, and the car is held for you on the day. No deposit is needed to drive it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="split split--form" style="align-items:start;gap:clamp(32px,5vw,72px)">
+      <!-- FORM -->
+      <div class="reveal">
+        <form class="form" id="bookForm" novalidate>
+          <div class="field--row" style="display:grid">
+            <div class="field">
+              <label for="fName">Full name</label>
+              <input id="fName" name="name" type="text" placeholder="Ada Okafor" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="fPhone">Phone number</label>
+              <input id="fPhone" name="phone" type="tel" placeholder="0801 234 5678" required autocomplete="tel">
+            </div>
+          </div>
+          <div class="field">
+            <label for="fEmail">Email</label>
+            <input id="fEmail" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="fCar">Car you want to drive</label>
+            <select id="fCar" name="car">
+              <option value="">Not sure yet &mdash; advise me</option>
+            </select>
+          </div>
+          <div class="field--row" style="display:grid">
+            <div class="field">
+              <label for="fDate">Preferred date</label>
+              <input id="fDate" name="date" type="date" required>
+            </div>
+            <div class="field">
+              <label for="fTime">Preferred time</label>
+              <select id="fTime" name="time">
+                <option>09:00</option><option>10:00</option><option>11:00</option>
+                <option selected>12:00</option><option>14:00</option><option>15:00</option>
+                <option>16:00</option><option>17:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fMsg">Anything we should know</label>
+            <textarea id="fMsg" name="message" placeholder="Trade-in valuation, financing pre-qualification, bringing a second driver&hellip;"></textarea>
+          </div>
+          <div class="form__ok" id="formOk" role="status" aria-live="polite">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span id="formOkText">Request received. We will call you to confirm.</span>
+          </div>
+          <button class="btn btn--primary" type="submit" style="justify-self:start">Request the Slot</button>
+          <p class="form__note">We use your details only to arrange the viewing. No mailing list, no reselling of data. Bring your licence &mdash; the drive runs 30 minutes unaccompanied.</p>
+        </form>
+      </div>
+
+      <!-- SHOWROOM INFO -->
+      <aside class="reveal" style="display:grid;gap:20px">
+        <div class="vd__panel" style="position:static">
+          <span class="eyebrow">The Showroom</span>
+          <h2 class="h3" style="margin-top:14px">14 Admiralty Way</h2>
+          <p class="muted" style="font-size:14px;line-height:1.75;margin-top:10px">
+            Lekki Phase 1, Lagos<br>Nigeria
+          </p>
+          <dl class="vd__specs" style="margin:22px 0 24px">
+            <div><dt>Mon &ndash; Fri</dt><dd>09:00 &ndash; 18:00</dd></div>
+            <div><dt>Saturday</dt><dd>10:00 &ndash; 16:00</dd></div>
+            <div><dt>Sunday</dt><dd>By appointment</dd></div>
+            <div><dt>Parking</dt><dd>On site</dd></div>
+          </dl>
+          <a class="btn btn--primary btn--block" href="tel:+2348012345678">+234 801 234 5678</a>
+          <a class="btn btn--ghost btn--block" href="mailto:hello@apexmotors.ng">hello@apexmotors.ng</a>
+          <p class="vd__note">Ask for Ade at the front desk &mdash; he keeps the inspection files.</p>
+        </div>
+
+        <div style="border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface)">
+          <div style="aspect-ratio:4/3;position:relative;background:
+              radial-gradient(circle at 62% 38%, rgba(240,160,48,.14), transparent 58%),
+              repeating-linear-gradient(0deg, transparent 0 34px, rgba(255,255,255,.045) 34px 35px),
+              repeating-linear-gradient(90deg, transparent 0 34px, rgba(255,255,255,.045) 34px 35px),
+              #0E0E10">
+            <span style="position:absolute;left:58%;top:34%;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 6px rgba(240,160,48,.18)"></span>
+            <span style="position:absolute;left:50%;top:56%;transform:translateX(-50%);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#8B8B90">Admiralty Way</span>
+            <span style="position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#55555A">Lekki Phase 1 &middot; Lagos</span>
+          </div>
+          <div style="padding:18px 20px;border-top:1px solid var(--line)">
+            <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=14+Admiralty+Way+Lekki+Phase+1+Lagos" target="_blank" rel="noopener">Open in Maps
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section">
+    <div class="container split split--faq" style="align-items:start;gap:clamp(32px,6vw,88px)">
+      <div class="reveal">
+        <span class="eyebrow">Before you come</span>
+        <h2 class="h2" style="margin-top:18px">Practical details.</h2>
+        <p class="lead" style="margin-top:18px">Bring a valid driver&rsquo;s licence and a second form of ID. Learners and provisional licences cannot take the car out, but you are welcome to sit in it.</p>
+      </div>
+      <div class="faq reveal">
+        <div class="faq__item is-open">
+          <button class="faq__q" aria-expanded="true">How long does a test drive take?<i class="faq__icon" aria-hidden="true"></i></button>
+          <div class="faq__a" style="max-height:200px"><p>About 45 minutes including the walkaround. The drive itself is 30 minutes on a fixed route that includes a rough stretch of road and a fast section, so you feel both comfort and composure.</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">Can I drive more than one car?<i class="faq__icon" aria-hidden="true"></i></button>
+          <div class="faq__a"><p>Yes, and most people do. Book two slots back to back &mdash; say so in the message box &mdash; and we will have both cars ready and warmed up when you arrive.</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">Do I need to pay a deposit to book?<i class="faq__icon" aria-hidden="true"></i></button>
+          <div class="faq__a"><p>No. Booking a slot is free. A deposit only applies once you have decided to buy and want us to hold the car off the floor while paperwork or financing clears.</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">Can you bring the car to me?<i class="faq__icon" aria-hidden="true"></i></button>
+          <div class="faq__a"><p>Within Lagos, for a confirmed buyer, yes. Island deliveries are usually same-day; mainland takes a little longer with traffic. For a first viewing we do ask you to come to the showroom.</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">Do you value trade-ins on the spot?<i class="faq__icon" aria-hidden="true"></i></button>
+          <div class="faq__a"><p>Mostly. Bring the documents, service history and both keys. Straightforward cars get a firm written number the same day, valid for seven days. Modified or accident-repaired cars take a little longer.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="index.html">
+            <svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2 22 20H2L12 2Z" stroke="#F0A030" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M12 9.5 16.6 18H7.4L12 9.5Z" fill="#F0A030"/>
+            </svg>
+            <span>Apex Motors</span>
+          </a>
+          <p>A curated showroom for performance and luxury automobiles. Every car inspected, every history verified, every price stated plainly.</p>
+        </div>
+        <div>
+          <h4>Showroom</h4>
+          <address>
+            14 Admiralty Way<br>
+            Lekki Phase 1, Lagos<br>
+            Nigeria
+          </address>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+2348012345678">+234 801 234 5678</a></li>
+            <li><a href="mailto:hello@apexmotors.ng">hello@apexmotors.ng</a></li>
+            <li><a href="contact.html">Book a viewing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon &ndash; Fri &middot; 9:00 &ndash; 18:00</li>
+            <li>Saturday &middot; 10:00 &ndash; 16:00</li>
+            <li>Sunday &middot; By appointment</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> Apex Motors Ltd. All rights reserved.</span>
+        <span class="footer__live"><i class="dot" aria-hidden="true"></i> Inventory updated 12 minutes ago</span>
+        <nav aria-label="Legal">
+          <a href="privacy.html">Privacy</a>
+          <a href="cookies.html">Cookies</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+
+  <script src="assets/data.js"></script>
+  
+  <script src="assets/contact.js"></script>
+</body>
+</html>

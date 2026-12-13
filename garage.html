@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saved Cars &mdash; Your Shortlist | Apex Motors</title>
+  <meta name="description" content="Your Apex Motors shortlist: the cars you have saved, their combined value and typical monthly financing, all stored privately on this device.">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="canonical" href="https://apexmotors.ng/garage.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="siteNav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Apex Motors home">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2 22 20H2L12 2Z" stroke="#F0A030" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M12 9.5 16.6 18H7.4L12 9.5Z" fill="#F0A030"/>
+        </svg>
+        <span>Apex Motors</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="index.html#process">How It Works</a>
+        <a href="contact.html">Visit Us</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__saved" href="garage.html" data-count="0" aria-label="Saved cars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 15 3.5 9.2A4.7 4.7 0 0 1 12 6.4a4.7 4.7 0 0 1 8.5 2.8C20.5 15 12 20.5 12 20.5Z"/></svg><span class="nav__saved-count" data-saved-count>0</span></a>
+        <a class="nav__phone" href="tel:+2348012345678">+234 801 234 5678</a>
+        <a class="btn btn--primary btn--sm" href="contact.html">Book a Test Drive</a>
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="inventory.html">Inventory</a>
+    <a href="index.html#process">How It Works</a>
+    <a href="contact.html">Visit Us</a>
+        <a href="garage.html">Saved Cars <span class="mm-count" data-saved-count>0</span></a>
+    <a class="btn btn--primary btn--block" href="contact.html">Book a Test Drive</a>
+  </div>
+
+    <!-- ===== PAGE HEAD ===== -->
+  <section class="page-head">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span>/</span><span>Saved cars</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span>Your shortlist</p>
+      <h1 class="h1">Saved cars</h1>
+      <p class="lead">Everything you have hearted, in one place. Your shortlist lives on this device only &mdash; no account, no email, no nagging.</p>
+    </div>
+  </section>
+
+  <!-- ===== SHORTLIST ===== -->
+  <section class="section section--tight">
+    <div class="container">
+
+      <div class="shortlist-bar" id="shortlistBar" hidden>
+        <div class="shortlist-bar__stats">
+          <div class="shortlist-bar__stat"><span>Cars saved</span><strong id="stCount">0</strong></div>
+          <div class="shortlist-bar__stat"><span>Combined value</span><strong id="stTotal">&mdash;</strong></div>
+          <div class="shortlist-bar__stat shortlist-bar__stat--accent"><span>Typical financing</span><strong id="stMonthly">&mdash;</strong></div>
+        </div>
+        <div class="shortlist-bar__actions">
+          <a class="btn btn--primary btn--sm" href="contact.html">Book a viewing</a>
+          <a class="btn btn--ghost btn--sm" id="shortlistMail" href="#" hidden>Email me this list</a>
+          <button class="btn btn--ghost btn--sm" id="clearSaved" type="button">Clear all</button>
+        </div>
+      </div>
+
+      <div class="grid" id="garageGrid"></div>
+
+      <div class="empty" id="garageEmpty" hidden>
+        <h3>Nothing shortlisted yet.</h3>
+        <p>Tap the heart on any car and it lands here, so you can compare them side by side before you call us.</p>
+        <div class="empty-actions">
+          <a class="btn btn--primary" href="inventory.html">Browse the inventory</a>
+          <a class="btn btn--ghost" href="index.html#inventory">See this week&rsquo;s picks</a>
+        </div>
+      </div>
+
+      <p class="garage-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.6h.01"/></svg>
+        <span>Prices are guide prices in Nigerian Naira and are confirmed at viewing. Financing shown assumes a 48-month plan at an indicative rate and is not a credit offer. Your shortlist is stored in this browser and can be cleared at any time.</span>
+      </p>
+
+    </div>
+  </section>
+
+<footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="index.html">
+            <svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2 22 20H2L12 2Z" stroke="#F0A030" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M12 9.5 16.6 18H7.4L12 9.5Z" fill="#F0A030"/>
+            </svg>
+            <span>Apex Motors</span>
+          </a>
+          <p>A curated showroom for performance and luxury automobiles. Every car inspected, every history verified, every price stated plainly.</p>
+        </div>
+        <div>
+          <h4>Showroom</h4>
+          <address>
+            14 Admiralty Way<br>
+            Lekki Phase 1, Lagos<br>
+            Nigeria
+          </address>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+2348012345678">+234 801 234 5678</a></li>
+            <li><a href="mailto:hello@apexmotors.ng">hello@apexmotors.ng</a></li>
+            <li><a href="contact.html">Book a viewing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon &ndash; Fri &middot; 9:00 &ndash; 18:00</li>
+            <li>Saturday &middot; 10:00 &ndash; 16:00</li>
+            <li>Sunday &middot; By appointment</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> Apex Motors Ltd. All rights reserved.</span>
+        <span class="footer__live"><i class="dot" aria-hidden="true"></i> Inventory updated 12 minutes ago</span>
+        <nav aria-label="Legal">
+          <a href="privacy.html">Privacy</a>
+          <a href="cookies.html">Cookies</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+
+  <script src="assets/garage.js"></script>
+
+</body>
+</html>
